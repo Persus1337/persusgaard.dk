@@ -8,22 +8,33 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="description" content="Gå en tur i sommerhuset direkte i browseren.">
 <title>Sommerhus H1</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 17 16 6l13 11v10H3z' fill='%23262a25'/%3E%3Cpath d='M12 18h12v9H12z' fill='%23e2b27a'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-BBsbgBtC.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-cm0yj-fh.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 17 16 6l13 11v10H3z' fill='%23262a25'/%3E%3Cpath d='M12 18h12v9H12z' fill='%23e2b27a'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-BprYygBu.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BrYQR0aC.css">
 </head>
 <body>
 <canvas id="c" aria-label="3D-visning af sommerhuset"></canvas>
 <div id="fade"></div>
 <div id="stick" aria-hidden="true"><i></i></div>
 <div id="hint" role="status"></div>
-<button id="act" hidden></button>
+<button id="act" hidden>Åbn døren<kbd>F</kbd></button>
 <nav id="bar" hidden>
   <button id="room" aria-haspopup="true" aria-expanded="false"><span id="roomname">Alrum</span><svg viewBox="0 0 12 8" width="12" height="8"><path d="M1 6.5 6 1.5l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   <button id="sun" class="ic" aria-label="Sol og klokkeslæt" aria-expanded="false"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="3.4"/><path d="M10 1.8v2M10 16.2v2M1.8 10h2M16.2 10h2M4.2 4.2l1.4 1.4M14.4 14.4l1.4 1.4M4.2 15.8l1.4-1.4M14.4 5.6l1.4-1.4"/></svg></button>
   <button id="pal" class="ic" aria-label="Materialer" aria-expanded="false"><svg viewBox="0 0 20 20" width="20" height="20"><path d="M3 3h6v6H3zM11 3h6v6h-6zM3 11h6v6H3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M11 11h6v6h-6z" fill="currentColor"/></svg></button>
   <button id="full" class="ic" aria-label="Fuld skærm"><svg viewBox="0 0 20 20" width="20" height="20"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button id="help" class="ic" aria-label="Styring" aria-expanded="false" hidden><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7.2a3 3 0 1 1 4.4 2.7c-.9.5-1.4 1-1.4 2"/><path d="M10 15.4v.1"/></svg></button>
 </nav>
+<dl id="keys" hidden>
+  <dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>Gå</dd>
+  <dt><kbd>↑</kbd><kbd>↓</kbd></dt><dd>Gå frem og tilbage</dd>
+  <dt><kbd>←</kbd><kbd>→</kbd></dt><dd>Drej</dd>
+  <dt><kbd>Shift</kbd></dt><dd>Gå hurtigere</dd>
+  <dt><kbd>F</kbd></dt><dd>Åbn eller luk døren foran dig</dd>
+  <dt>Træk med musen</dt><dd>Se dig om</dd>
+  <dt>Klik på gulvet</dt><dd>Gå derhen</dd>
+  <dt>Klik på en dør</dt><dd>Åbn eller luk den</dd>
+</dl>
 <div id="sheet" hidden></div>
 <div id="mats" hidden></div>
 <div id="sol" hidden>
@@ -38,6 +49,6 @@
     <p id="msg">Henter huset</p>
     <button id="go" hidden>Gå indenfor</button>
   </div>
-</div>
+</div>
 </body>
 </html>
